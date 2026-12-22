@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Quang Huy — Backend &amp; Cloud-Native Engineer</title>
+  <meta
+    name="description"
+    content="Minimalist engineering portfolio of Nguyen Quang Huy — Backend, DevOps &amp; Cloud-Native Engineer. Featuring multi-audience project showcases, architecture diagrams, and STAR stories."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Minimal Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Nguyen Quang Huy Home">NQH.</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#experience" id="nav-experience">Experience</a>
+        <a href="#projects" id="nav-projects">Projects</a>
+        <a href="#skills" id="nav-skills">Skills</a>
+        <a href="#education" id="nav-education">Education</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <button
+          id="theme-toggle"
+          type="button"
+          class="theme-btn"
+          aria-label="Toggle light or dark mode"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span id="theme-label" class="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="availability-line">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="hero-availability">Seeking DevOps / Cloud Engineer Internship</span>
+      </div>
+      <h1 id="hero-name" class="hero-name">Nguyen Quang Huy</h1>
+      <p id="hero-title" class="hero-role">Backend &amp; Cloud-Native Engineer</p>
+      <p id="hero-summary" class="hero-summary"></p>
+
+      <div class="hero-actions">
+        <a href="#projects" id="hero-projects-btn" class="btn-primary">View Selected Projects</a>
+        <a
+          id="hero-contact-btn"
+          href="mailto:huyqktk@gmail.com"
+          class="btn-secondary"
+        >
+          Contact via Email
+        </a>
+      </div>
+
+      <ul id="hero-meta" class="meta-row" aria-label="Contact information"></ul>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section" aria-labelledby="heading-experience">
+      <div class="section-header">
+        <h2 id="heading-experience" class="section-title">Experience</h2>
+      </div>
+      <div id="experience-list" class="editorial-list"></div>
+    </section>
+
+    <!-- Projects (Portfolio Showcase Generator) -->
+    <section id="projects" class="section" aria-labelledby="heading-projects">
+      <div class="section-header section-header-row">
+        <div>
+          <h2 id="heading-projects" class="section-title">Selected Projects</h2>
+          <p id="projects-note" class="section-note">
+            Each project includes a multi-audience showcase dossier: Executive Summary, Technical Deep-Dive, System Architecture, and STAR Interview Story.
+          </p>
+        </div>
+      </div>
+      <div id="projects-list" class="project-list"></div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section" aria-labelledby="heading-skills">
+      <div class="section-header">
+        <h2 id="heading-skills" class="section-title">Technical Skills</h2>
+      </div>
+      <div id="skills-grid" class="skills-table"></div>
+    </section>
+
+    <!-- Education & Certificates -->
+    <section id="education" class="section" aria-labelledby="heading-education">
+      <div class="section-header">
+        <h2 id="heading-education" class="section-title">Education &amp; Certificates</h2>
+      </div>
+      <div id="education-block" class="editorial-list"></div>
+      <div id="certificates-block" class="cert-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 Nguyen Quang Huy · Ha Dong, Ha Noi</p>
+      <div class="footer-links">
+        <a href="mailto:huyqktk@gmail.com">huyqktk@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/huyvnnb" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimalist Project Showcase Modal -->
+  <div
+    id="showcase-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p id="modal-meta" class="mono-meta"></p>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button id="modal-close" type="button" class="icon-btn" aria-label="Close showcase">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist" aria-label="Showcase Audience Views">
+        <button type="button" role="tab" class="tab-btn" data-tab="executive" aria-selected="true">
+          Executive Summary
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="deepDive" aria-selected="false">
+          Technical Deep-Dive
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="architecture" aria-selected="false">
+          Architecture
+        </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="star" aria-selected="false">
+          STAR Story
+        </button>
+      </div>
+
+      <div id="modal-body" class="modal-body"></div>
+
+      <div class="modal-footer">
+        <div class="modal-footer-links">
+          <a id="modal-repo-link" href="#" target="_blank" rel="noopener" class="text-link">
+            GitHub Repo ↗
+          </a>
+          <span aria-hidden="true" class="muted-sep">·</span>
+          <a id="modal-md-link" href="#" target="_blank" rel="noopener" class="text-link">
+            Markdown Dossier ↗
+          </a>
+        </div>
+        <button id="modal-done" type="button" class="btn-secondary btn-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Copy Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
