@@ -261,7 +261,7 @@ export const portfolioLocales = {
         subtitle: "AI-Powered SOC Event Investigation Platform",
         role: "Fullstack Developer",
         period: "09/2026 – Present",
-        repoUrl: "https://github.com/HuyHoang4477/AI_Event_Search",
+        repoUrl: "https://github.com/huyvnnb/AI_Event_Search",
         showcaseFile: "./showcase/ai-event-search.md",
         brief:
           "Enables SOC analysts to investigate security logs using natural-language Vietnamese questions without writing SQL, combining multi-agent MITRE ATT&CK correlation with a defense-in-depth query security layer.",
@@ -613,7 +613,7 @@ export const portfolioLocales = {
         subtitle: "Nền tảng điều tra sự kiện SOC ứng dụng AI",
         role: "Fullstack Developer",
         period: "09/2026 – Hiện tại",
-        repoUrl: "https://github.com/HuyHoang4477/AI_Event_Search",
+        repoUrl: "https://github.com/huyvnnb/AI_Event_Search",
         showcaseFile: "./showcase/ai-event-search.md",
         brief:
           "Giúp chuyên viên SOC điều tra log bảo mật bằng câu hỏi tiếng Việt tự nhiên mà không cần viết SQL, kết hợp quy trình multi-agent ánh xạ MITRE ATT&CK và kiến trúc truy vấn bảo mật nhiều lớp.",

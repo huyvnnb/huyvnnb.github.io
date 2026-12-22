@@ -1,7 +1,7 @@
 # AI Event Search — Portfolio Showcase
 
 > **Role:** Fullstack Developer | **Timeline:** 09/2026 – Present  
-> **Repository:** [github.com/HuyHoang4477/AI_Event_Search](https://github.com/HuyHoang4477/AI_Event_Search)  
+> **Repository:** [github.com/huyvnnb/AI_Event_Search](https://github.com/huyvnnb/AI_Event_Search)  
 > **Stack:** Python, FastAPI, Next.js, ClickHouse, PostgreSQL, SQLGlot, Elastic Common Schema (ECS), MITRE ATT&CK
 
 ---
